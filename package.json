@@ -1,0 +1,33 @@
+{
+  "name": "crypto-wallet-cli",
+  "version": "1.0.0",
+  "description": "Multi-chain crypto wallet CLI for AI agents - Ethereum, Solana, Polygon, Arbitrum, Base",
+  "main": "index.js",
+  "bin": {
+    "crypto-wallet": "./scripts/wallet.js"
+  },
+  "scripts": {
+    "start": "node scripts/wallet.js",
+    "test": "node scripts/test.js"
+  },
+  "keywords": [
+    "crypto",
+    "wallet",
+    "ethereum",
+    "solana",
+    "blockchain",
+    "web3"
+  ],
+  "author": "Artoria",
+  "license": "MIT",
+  "dependencies": {
+    "ethers": "^6.9.0",
+    "@solana/web3.js": "^1.87.0",
+    "bip39": "^3.1.0",
+    "hdkey": "^2.1.0",
+    "crypto": "^1.0.1",
+    "commander": "^11.1.0",
+    "chalk": "^4.1.2",
+    "inquirer": "^8.2.5"
+  }
+}
